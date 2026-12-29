@@ -7,11 +7,11 @@
         "owner": "NixOS",
         "repo": "nixpkgs"
       },
-      "branch": "nixos-25.11",
+      "branch": "release-26.11",
       "submodules": false,
-      "revision": "0590cd39f728e129122770c029970378a79d076a",
-      "url": "https://github.com/NixOS/nixpkgs/archive/0590cd39f728e129122770c029970378a79d076a.tar.gz",
-      "hash": "sha256-BHoB/XpbqoZkVYZCfXJXfkR+GXFqwb/4zbWnOr2cRcU="
+      "revision": "98f27b1973ce7c64b52ef5279b443ac8ce8a93b1",
+      "url": "https://github.com/NixOS/nixpkgs/archive/98f27b1973ce7c64b52ef5279b443ac8ce8a93b1.tar.gz",
+      "hash": "sha256-HUlJO1f6g2SM61ZcxAQGsaF/1HEI5Q/WhnJ4q3kqBf4="
     }
   },
   "version": 8
