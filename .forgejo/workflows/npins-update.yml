@@ -1,0 +1,11 @@
+name: npins update
+
+on:
+  schedule:
+    - cron: '0 4 * * *'
+  workflow_dispatch:
+
+jobs:
+  update:
+    uses: https://vm-forgejo.tail5a98.ts.net/gooilers123/ci/.forgejo/workflows/npins-update.yml@main
+    secrets: inherit
